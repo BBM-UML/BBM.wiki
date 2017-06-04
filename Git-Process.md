@@ -1,1 +1,16 @@
 #Process when using github
+Create repository
+	↓
+Clone to PC
+	↓
+Edit and check status
+	↓
+Git add
+　　　　 ↓
+After that Commit
+	↓
+Push to　server
+	↓
+Pull request to merge
+	↓
+Confirm request and merge
