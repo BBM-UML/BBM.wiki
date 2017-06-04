@@ -27,3 +27,7 @@ Git Command
 　To Compare 
 　　<code>git diff HEAD^ HEAD</code>	// compare 2 version lien tiep
 　　<code>git diff HEAD~2 HEAD</code>   // compare 2 version bat ki
+
+ To resolve conflict
+    git mergetool
+    git commit -a
