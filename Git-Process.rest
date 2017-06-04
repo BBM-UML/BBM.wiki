@@ -1,4 +1,4 @@
-#Process when using github
+●Process when using github
 
 Create repository
 	↓
@@ -7,7 +7,7 @@ Clone to PC
 Edit and check status
 	↓
 Git add
-　　　　 ↓
+        ↓
 After that Commit
 	↓
 Push to　server
