@@ -5,3 +5,4 @@
     Remove redundant in conflict file
     git commit
     git push
+#Option :+1: git mergetool -t meld
